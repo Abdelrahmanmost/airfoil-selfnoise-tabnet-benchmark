@@ -5,7 +5,7 @@ A supplementary computational archive accompanying the Scientific Reports manusc
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Python 3.10](https://img.shields.io/badge/python-3.10-blue.svg)](https://www.python.org/downloads/release/python-31012/)
-<!-- Add the Zenodo DOI badge after the first release. -->
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25054371-blue.svg)](https://doi.org/10.5281/zenodo.25054371)
 
 ## Contents
 
@@ -50,13 +50,15 @@ The original dataset licensing terms remain applicable.
 
 The supplementary computational materials are publicly available through this repository.
 
-An archived version will also be deposited in Zenodo to ensure long-term accessibility and provide a persistent Digital Object Identifier (DOI).
+An archived version is deposited in Zenodo for long-term accessibility, with a persistent Digital Object Identifier (DOI).
 
 ## Citation
 
 Please cite the associated research article and the archived repository when using these materials.
 
-**Zenodo DOI:** To be assigned upon the first release.
+**Zenodo DOI (version 1.0.0):** [10.5281/zenodo.25054371](https://doi.org/10.5281/zenodo.25054371)
+
+**Concept DOI (latest version):** [10.5281/zenodo.25054370](https://doi.org/10.5281/zenodo.25054370)
 
 ## License
 

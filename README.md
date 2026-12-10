@@ -4,7 +4,7 @@ Reproduction and verification archive for the Scientific Reports manuscript.
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Python 3.10](https://img.shields.io/badge/python-3.10-blue.svg)](https://www.python.org/downloads/release/python-31012/)
-[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.XXXXXXX-lightgrey.svg)](#license-and-citation)
+<!-- Zenodo record DOI is assigned on the first release. When it is, replace this comment with the DOI badge: [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.NNNNNNN-blue.svg)](#license-and-citation) -->
 
 ## Contents
 
@@ -199,5 +199,5 @@ is created.
 
 Code and documentation are released under the MIT licence, see `LICENSE`. The dataset
 file is redistributed under its original CC BY 4.0 licence. Citation metadata is in
-`CITATION.cff`; Zenodo metadata is in `.zenodo.json`. The DOI badge above is a
-placeholder until Zenodo assigns the record DOI.
+`CITATION.cff`; Zenodo metadata is in `.zenodo.json`. The Zenodo record DOI is
+assigned on the first release and will be added to this file when it is issued.

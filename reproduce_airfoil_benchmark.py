@@ -9,14 +9,7 @@ Verification Pipeline for:
    for Airfoil Self-Noise Prediction"
   Authors: Abdelrahman Mostafa, Mira M. Suliman, Mofreh Milad, Amr A. Zamel, Mohamed Adel
 
-Usage:
-  1. Fast deterministic evaluation & full table reproduction from archived OOF/holdout
-     predictions and partitions (runs in ~2 seconds, requires only numpy/pandas/scipy/sklearn):
-       python reproduce_airfoil_benchmark.py
-
-  2. Full end-to-end retraining and 50-trial Optuna TPE search from raw data:
-       python reproduce_airfoil_benchmark.py --retrain
-================================================================================
+====================================================================
 """
 import argparse
 import math

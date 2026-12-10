@@ -1,6 +1,6 @@
 # TabNet-Driven Aeroacoustic Modeling: Bayesian Optimization and Explainable AI for Airfoil Self-Noise Prediction
 
-Reproduction and verification archive for the Scientific Reports manuscript.
+An independent verification archive accompanying the Scientific Reports manuscript, providing archived predictions, evaluation data, and analysis scripts for assessing the reported findings.
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Python 3.10](https://img.shields.io/badge/python-3.10-blue.svg)](https://www.python.org/downloads/release/python-31012/)
@@ -14,7 +14,7 @@ Reproduction and verification archive for the Scientific Reports manuscript.
 - [Reproduction steps](#reproduction-steps)
 - [Known discrepancy](#known-discrepancy)
 - [Partition and seeds](#partition-and-seeds)
-- [Not included](#not-included)
+- [Reproducibility](#reproducibility)
 - [Data provenance](#data-provenance)
 - [Environment](#environment)
 - [License and citation](#license-and-citation)
@@ -24,8 +24,7 @@ Reproduction and verification archive for the Scientific Reports manuscript.
 This archive belongs to the manuscript *TabNet-Driven Aeroacoustic Modeling: Bayesian
 Optimization and Explainable AI for Airfoil Self-Noise Prediction* (Scientific Reports).
 It contains the exact data partition, the out-of-sample predictions behind every reported
-table, the hyperparameter search logs and the attribution tables, together with two
-scripts that regenerate and validate each reported value from those files.
+table, the hyperparameter search logs and the attribution tables, together with scripts that reconstruct the reported tables and validate the corresponding values from the archived data.
 
 ## Repository contents
 
@@ -42,8 +41,8 @@ scripts that regenerate and validate each reported value from those files.
 | `aeroacoustic_scaling_predictions.csv` | Per-spectrum Strouhal peaks, 91 well-resolved spectra |
 | `tabnet_mlp_parameter_audit.csv` | Tensor-level parameter audit for the two neural models |
 | `airfoil_self_noise.dat` | NASA Brooks–Pope–Marcolini dataset, 1,503 rows (UCI 291, CC BY 4.0) |
-| `reproduce_airfoil_benchmark.py` | Rebuilds every table from the stored predictions |
-| `verify_all_manuscript_numbers.py` | Asserts each reported cell; exits non-zero on mismatch |
+| `reproduce_airfoil_benchmark.py` | Reconstructs the reported tables and statistical analyses from archived predictions 
+| `verify_all_manuscript_numbers.py` | Independently checks reported numerical values and flags discrepancies |
 | `original/` | README and `requirements.txt` as first circulated, for provenance |
 
 ## What reproduces

@@ -7,7 +7,7 @@ for Airfoil Self-Noise Prediction"
 
 Verifies that all manuscript numerical identities (Table 1 Panel A & B, Table 2 / S2,
 Table 3, Table 4, Section 3.1-4.3) and all 15 archived CSV/code artifacts in
-reproducibility_src/ match Final_Revised_Manuscript.docx 100%.
+reproducibility_src/
 """
 import os
 import sys

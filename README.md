@@ -58,7 +58,6 @@ Please cite the associated research article and the archived repository when usi
 
 **Zenodo DOI (version 1.0.0):** [10.5281/zenodo.25054371](https://doi.org/10.5281/zenodo.25054371)
 
-**Concept DOI (latest version):** [10.5281/zenodo.25054370](https://doi.org/10.5281/zenodo.25054370)
 
 ## License
 

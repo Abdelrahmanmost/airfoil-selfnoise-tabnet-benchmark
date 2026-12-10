@@ -25,9 +25,7 @@ This archive belongs to the manuscript *TabNet-Driven Aeroacoustic Modeling: Bay
 Optimization and Explainable AI for Airfoil Self-Noise Prediction* (Scientific Reports).
 It contains the exact data partition, the out-of-sample predictions behind every reported
 table, the hyperparameter search logs and the attribution tables, together with two
-scripts that regenerate and check each reported value from those files. It is a
-reproduction and verification archive: the model training code that produced the
-predictions is not part of it.
+scripts that regenerate and validate each reported value from those files.
 
 ## Repository contents
 

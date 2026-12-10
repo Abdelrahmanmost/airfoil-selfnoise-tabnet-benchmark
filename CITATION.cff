@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this archive, please cite it together with the associated article."
+title: "Reproduction and verification archive for: TabNet-Driven Aeroacoustic Modeling: Bayesian Optimization and Explainable AI for Airfoil Self-Noise Prediction"
+abstract: >-
+  Data partition, out-of-sample predictions, hyperparameter search logs and
+  attribution tables for a benchmark of TabNet against thirteen other models on the
+  NASA Brooks-Pope-Marcolini airfoil self-noise dataset, together with scripts that
+  regenerate every reported table cell and statistic from the stored predictions.
+  Model training code is not included.
+type: software
+version: 1.0.0
+date-released: 2026-12-10
+license: MIT
+authors:
+  - family-names: Mostafa
+    given-names: Abdelrahman
+    orcid: "https://orcid.org/0009-0007-3424-319X"
+    affiliation: "Department of Mechatronics, Higher Technological Institute, 10th of Ramadan City, Egypt"
+  - family-names: Suliman
+    given-names: Mira M.
+    affiliation: "Computer and Systems Engineering Department, Faculty of Engineering, Zagazig University, Zagazig, Egypt"
+  - family-names: Milad
+    given-names: Mofreh
+    affiliation: "Mechanical Power Engineering Department, Faculty of Engineering, Zagazig University, Zagazig, Egypt"
+  - family-names: Zamel
+    given-names: Amr A.
+    affiliation: "Computer and Systems Engineering Department, Faculty of Engineering, Zagazig University, Zagazig, Egypt; Computer Engineering Department, Engineering and Information Technology College, Buraydah Private Colleges, Buraydah, Saudi Arabia"
+  - family-names: Adel
+    given-names: Mohamed
+    affiliation: "Mechanical Power Engineering Department, Faculty of Engineering, Zagazig University, Zagazig, Egypt"
+keywords:
+  - airfoil self-noise
+  - aeroacoustics
+  - TabNet
+  - tabular deep learning
+  - Bayesian optimization
+  - explainable AI
+  - reproducibility

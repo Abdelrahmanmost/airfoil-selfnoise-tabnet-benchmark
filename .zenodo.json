@@ -1,0 +1,43 @@
+{
+  "title": "Reproduction and verification archive for: TabNet-Driven Aeroacoustic Modeling: Bayesian Optimization and Explainable AI for Airfoil Self-Noise Prediction",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "version": "1.0.0",
+  "language": "eng",
+  "publication_date": "2026-12-10",
+  "creators": [
+    {
+      "name": "Mostafa, Abdelrahman",
+      "affiliation": "Department of Mechatronics, Higher Technological Institute, 10th of Ramadan City, Egypt",
+      "orcid": "0009-0007-3424-319X"
+    },
+    {
+      "name": "Suliman, Mira M.",
+      "affiliation": "Computer and Systems Engineering Department, Faculty of Engineering, Zagazig University, Zagazig, Egypt"
+    },
+    {
+      "name": "Milad, Mofreh",
+      "affiliation": "Mechanical Power Engineering Department, Faculty of Engineering, Zagazig University, Zagazig, Egypt"
+    },
+    {
+      "name": "Zamel, Amr A.",
+      "affiliation": "Computer and Systems Engineering Department, Faculty of Engineering, Zagazig University, Zagazig, Egypt; Computer Engineering Department, Engineering and Information Technology College, Buraydah Private Colleges, Buraydah, Saudi Arabia"
+    },
+    {
+      "name": "Adel, Mohamed",
+      "affiliation": "Mechanical Power Engineering Department, Faculty of Engineering, Zagazig University, Zagazig, Egypt"
+    }
+  ],
+  "description": "<p>Data partition, out-of-sample predictions, hyperparameter search logs and attribution tables for a benchmark of TabNet against thirteen other models on the NASA Brooks&ndash;Pope&ndash;Marcolini airfoil self-noise dataset (1,503 observations, 106 acoustic spectra).</p><p>The archive is a reproduction and verification archive. It contains the exact 106-configuration five-fold partition and the locked 80/20 split, the predictions behind every reported table, and two scripts that regenerate every table cell and statistic from those files. The model training code that produced the predictions is not included.</p><p>Dataset: UCI Machine Learning Repository, id 291, DOI 10.24432/C5VW2C, CC BY 4.0.</p>",
+  "keywords": [
+    "airfoil self-noise",
+    "aeroacoustics",
+    "TabNet",
+    "tabular deep learning",
+    "Bayesian optimization",
+    "explainable AI",
+    "reproducibility"
+  ],
+  "notes": "Companion to the manuscript of the same title. Code and documentation MIT; the dataset file is redistributed under CC BY 4.0."
+}

@@ -1,0 +1,118 @@
+model,parameter_name,shape,numel,is_active_step
+MLP-Opt-L5,net.0.weight,"(132, 5)",660,1
+MLP-Opt-L5,net.0.bias,"(132,)",132,1
+MLP-Opt-L5,net.1.weight,"(132,)",132,1
+MLP-Opt-L5,net.1.bias,"(132,)",132,1
+MLP-Opt-L5,net.4.weight,"(246, 132)",32472,1
+MLP-Opt-L5,net.4.bias,"(246,)",246,1
+MLP-Opt-L5,net.5.weight,"(246,)",246,1
+MLP-Opt-L5,net.5.bias,"(246,)",246,1
+MLP-Opt-L5,net.8.weight,"(172, 246)",42312,1
+MLP-Opt-L5,net.8.bias,"(172,)",172,1
+MLP-Opt-L5,net.9.weight,"(172,)",172,1
+MLP-Opt-L5,net.9.bias,"(172,)",172,1
+MLP-Opt-L5,net.12.weight,"(92, 172)",15824,1
+MLP-Opt-L5,net.12.bias,"(92,)",92,1
+MLP-Opt-L5,net.13.weight,"(92,)",92,1
+MLP-Opt-L5,net.13.bias,"(92,)",92,1
+MLP-Opt-L5,net.16.weight,"(118, 92)",10856,1
+MLP-Opt-L5,net.16.bias,"(118,)",118,1
+MLP-Opt-L5,net.17.weight,"(118,)",118,1
+MLP-Opt-L5,net.17.bias,"(118,)",118,1
+MLP-Opt-L5,net.20.weight,"(1, 118)",118,1
+MLP-Opt-L5,net.20.bias,"(1,)",1,1
+TabNet-Optimized,initial_bn.weight,"(5,)",5,1
+TabNet-Optimized,initial_bn.bias,"(5,)",5,1
+TabNet-Optimized,encoder.initial_bn.weight,"(5,)",5,0
+TabNet-Optimized,encoder.initial_bn.bias,"(5,)",5,0
+TabNet-Optimized,encoder.initial_splitter.shared.shared_layers.0.weight,"(112, 5)",560,1
+TabNet-Optimized,encoder.initial_splitter.shared.shared_layers.1.weight,"(112, 56)",6272,1
+TabNet-Optimized,encoder.initial_splitter.shared.glu_layers.0.bn.bn.weight,"(112,)",112,0
+TabNet-Optimized,encoder.initial_splitter.shared.glu_layers.0.bn.bn.bias,"(112,)",112,0
+TabNet-Optimized,encoder.initial_splitter.shared.glu_layers.1.bn.bn.weight,"(112,)",112,0
+TabNet-Optimized,encoder.initial_splitter.shared.glu_layers.1.bn.bn.bias,"(112,)",112,0
+TabNet-Optimized,encoder.initial_splitter.specifics.glu_layers.0.fc.weight,"(112, 56)",6272,0
+TabNet-Optimized,encoder.initial_splitter.specifics.glu_layers.0.bn.bn.weight,"(112,)",112,0
+TabNet-Optimized,encoder.initial_splitter.specifics.glu_layers.0.bn.bn.bias,"(112,)",112,0
+TabNet-Optimized,encoder.initial_splitter.specifics.glu_layers.1.fc.weight,"(112, 56)",6272,0
+TabNet-Optimized,encoder.initial_splitter.specifics.glu_layers.1.bn.bn.weight,"(112,)",112,0
+TabNet-Optimized,encoder.initial_splitter.specifics.glu_layers.1.bn.bn.bias,"(112,)",112,0
+TabNet-Optimized,encoder.feat_transformers.0.shared.glu_layers.0.bn.bn.weight,"(112,)",112,1
+TabNet-Optimized,encoder.feat_transformers.0.shared.glu_layers.0.bn.bn.bias,"(112,)",112,1
+TabNet-Optimized,encoder.feat_transformers.0.shared.glu_layers.1.bn.bn.weight,"(112,)",112,1
+TabNet-Optimized,encoder.feat_transformers.0.shared.glu_layers.1.bn.bn.bias,"(112,)",112,1
+TabNet-Optimized,encoder.feat_transformers.0.specifics.glu_layers.0.fc.weight,"(112, 56)",6272,1
+TabNet-Optimized,encoder.feat_transformers.0.specifics.glu_layers.0.bn.bn.weight,"(112,)",112,1
+TabNet-Optimized,encoder.feat_transformers.0.specifics.glu_layers.0.bn.bn.bias,"(112,)",112,1
+TabNet-Optimized,encoder.feat_transformers.0.specifics.glu_layers.1.fc.weight,"(112, 56)",6272,1
+TabNet-Optimized,encoder.feat_transformers.0.specifics.glu_layers.1.bn.bn.weight,"(112,)",112,1
+TabNet-Optimized,encoder.feat_transformers.0.specifics.glu_layers.1.bn.bn.bias,"(112,)",112,1
+TabNet-Optimized,encoder.feat_transformers.1.shared.glu_layers.0.bn.bn.weight,"(112,)",112,1
+TabNet-Optimized,encoder.feat_transformers.1.shared.glu_layers.0.bn.bn.bias,"(112,)",112,1
+TabNet-Optimized,encoder.feat_transformers.1.shared.glu_layers.1.bn.bn.weight,"(112,)",112,1
+TabNet-Optimized,encoder.feat_transformers.1.shared.glu_layers.1.bn.bn.bias,"(112,)",112,1
+TabNet-Optimized,encoder.feat_transformers.1.specifics.glu_layers.0.fc.weight,"(112, 56)",6272,1
+TabNet-Optimized,encoder.feat_transformers.1.specifics.glu_layers.0.bn.bn.weight,"(112,)",112,1
+TabNet-Optimized,encoder.feat_transformers.1.specifics.glu_layers.0.bn.bn.bias,"(112,)",112,1
+TabNet-Optimized,encoder.feat_transformers.1.specifics.glu_layers.1.fc.weight,"(112, 56)",6272,1
+TabNet-Optimized,encoder.feat_transformers.1.specifics.glu_layers.1.bn.bn.weight,"(112,)",112,1
+TabNet-Optimized,encoder.feat_transformers.1.specifics.glu_layers.1.bn.bn.bias,"(112,)",112,1
+TabNet-Optimized,encoder.feat_transformers.2.shared.glu_layers.0.bn.bn.weight,"(112,)",112,1
+TabNet-Optimized,encoder.feat_transformers.2.shared.glu_layers.0.bn.bn.bias,"(112,)",112,1
+TabNet-Optimized,encoder.feat_transformers.2.shared.glu_layers.1.bn.bn.weight,"(112,)",112,1
+TabNet-Optimized,encoder.feat_transformers.2.shared.glu_layers.1.bn.bn.bias,"(112,)",112,1
+TabNet-Optimized,encoder.feat_transformers.2.specifics.glu_layers.0.fc.weight,"(112, 56)",6272,1
+TabNet-Optimized,encoder.feat_transformers.2.specifics.glu_layers.0.bn.bn.weight,"(112,)",112,1
+TabNet-Optimized,encoder.feat_transformers.2.specifics.glu_layers.0.bn.bn.bias,"(112,)",112,1
+TabNet-Optimized,encoder.feat_transformers.2.specifics.glu_layers.1.fc.weight,"(112, 56)",6272,1
+TabNet-Optimized,encoder.feat_transformers.2.specifics.glu_layers.1.bn.bn.weight,"(112,)",112,1
+TabNet-Optimized,encoder.feat_transformers.2.specifics.glu_layers.1.bn.bn.bias,"(112,)",112,1
+TabNet-Optimized,encoder.feat_transformers.3.shared.glu_layers.0.bn.bn.weight,"(112,)",112,1
+TabNet-Optimized,encoder.feat_transformers.3.shared.glu_layers.0.bn.bn.bias,"(112,)",112,1
+TabNet-Optimized,encoder.feat_transformers.3.shared.glu_layers.1.bn.bn.weight,"(112,)",112,1
+TabNet-Optimized,encoder.feat_transformers.3.shared.glu_layers.1.bn.bn.bias,"(112,)",112,1
+TabNet-Optimized,encoder.feat_transformers.3.specifics.glu_layers.0.fc.weight,"(112, 56)",6272,1
+TabNet-Optimized,encoder.feat_transformers.3.specifics.glu_layers.0.bn.bn.weight,"(112,)",112,1
+TabNet-Optimized,encoder.feat_transformers.3.specifics.glu_layers.0.bn.bn.bias,"(112,)",112,1
+TabNet-Optimized,encoder.feat_transformers.3.specifics.glu_layers.1.fc.weight,"(112, 56)",6272,1
+TabNet-Optimized,encoder.feat_transformers.3.specifics.glu_layers.1.bn.bn.weight,"(112,)",112,1
+TabNet-Optimized,encoder.feat_transformers.3.specifics.glu_layers.1.bn.bn.bias,"(112,)",112,1
+TabNet-Optimized,encoder.feat_transformers.4.shared.glu_layers.0.bn.bn.weight,"(112,)",112,1
+TabNet-Optimized,encoder.feat_transformers.4.shared.glu_layers.0.bn.bn.bias,"(112,)",112,1
+TabNet-Optimized,encoder.feat_transformers.4.shared.glu_layers.1.bn.bn.weight,"(112,)",112,1
+TabNet-Optimized,encoder.feat_transformers.4.shared.glu_layers.1.bn.bn.bias,"(112,)",112,1
+TabNet-Optimized,encoder.feat_transformers.4.specifics.glu_layers.0.fc.weight,"(112, 56)",6272,1
+TabNet-Optimized,encoder.feat_transformers.4.specifics.glu_layers.0.bn.bn.weight,"(112,)",112,1
+TabNet-Optimized,encoder.feat_transformers.4.specifics.glu_layers.0.bn.bn.bias,"(112,)",112,1
+TabNet-Optimized,encoder.feat_transformers.4.specifics.glu_layers.1.fc.weight,"(112, 56)",6272,1
+TabNet-Optimized,encoder.feat_transformers.4.specifics.glu_layers.1.bn.bn.weight,"(112,)",112,1
+TabNet-Optimized,encoder.feat_transformers.4.specifics.glu_layers.1.bn.bn.bias,"(112,)",112,1
+TabNet-Optimized,encoder.feat_transformers.5.shared.glu_layers.0.bn.bn.weight,"(112,)",112,1
+TabNet-Optimized,encoder.feat_transformers.5.shared.glu_layers.0.bn.bn.bias,"(112,)",112,1
+TabNet-Optimized,encoder.feat_transformers.5.shared.glu_layers.1.bn.bn.weight,"(112,)",112,1
+TabNet-Optimized,encoder.feat_transformers.5.shared.glu_layers.1.bn.bn.bias,"(112,)",112,1
+TabNet-Optimized,encoder.feat_transformers.5.specifics.glu_layers.0.fc.weight,"(112, 56)",6272,1
+TabNet-Optimized,encoder.feat_transformers.5.specifics.glu_layers.0.bn.bn.weight,"(112,)",112,1
+TabNet-Optimized,encoder.feat_transformers.5.specifics.glu_layers.0.bn.bn.bias,"(112,)",112,1
+TabNet-Optimized,encoder.feat_transformers.5.specifics.glu_layers.1.fc.weight,"(112, 56)",6272,1
+TabNet-Optimized,encoder.feat_transformers.5.specifics.glu_layers.1.bn.bn.weight,"(112,)",112,1
+TabNet-Optimized,encoder.feat_transformers.5.specifics.glu_layers.1.bn.bn.bias,"(112,)",112,1
+TabNet-Optimized,encoder.att_transformers.0.fc.weight,"(5, 24)",120,1
+TabNet-Optimized,encoder.att_transformers.0.bn.bn.weight,"(5,)",5,1
+TabNet-Optimized,encoder.att_transformers.0.bn.bn.bias,"(5,)",5,1
+TabNet-Optimized,encoder.att_transformers.1.fc.weight,"(5, 24)",120,1
+TabNet-Optimized,encoder.att_transformers.1.bn.bn.weight,"(5,)",5,1
+TabNet-Optimized,encoder.att_transformers.1.bn.bn.bias,"(5,)",5,1
+TabNet-Optimized,encoder.att_transformers.2.fc.weight,"(5, 24)",120,1
+TabNet-Optimized,encoder.att_transformers.2.bn.bn.weight,"(5,)",5,1
+TabNet-Optimized,encoder.att_transformers.2.bn.bn.bias,"(5,)",5,1
+TabNet-Optimized,encoder.att_transformers.3.fc.weight,"(5, 24)",120,1
+TabNet-Optimized,encoder.att_transformers.3.bn.bn.weight,"(5,)",5,1
+TabNet-Optimized,encoder.att_transformers.3.bn.bn.bias,"(5,)",5,1
+TabNet-Optimized,encoder.att_transformers.4.fc.weight,"(5, 24)",120,1
+TabNet-Optimized,encoder.att_transformers.4.bn.bn.weight,"(5,)",5,1
+TabNet-Optimized,encoder.att_transformers.4.bn.bn.bias,"(5,)",5,1
+TabNet-Optimized,encoder.att_transformers.5.fc.weight,"(5, 24)",120,1
+TabNet-Optimized,encoder.att_transformers.5.bn.bn.weight,"(5,)",5,1
+TabNet-Optimized,encoder.att_transformers.5.bn.bn.bias,"(5,)",5,1
+TabNet-Optimized,final_mapping.weight,"(1, 32)",32,1

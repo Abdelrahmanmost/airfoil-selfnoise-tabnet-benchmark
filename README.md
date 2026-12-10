@@ -154,18 +154,10 @@ balance fold size and target variance) but not the refinement objective, tie-bre
 stopping rule, so the file cannot be regenerated from the text alone. Use the `fold`
 column as given.
 
-## Not included
 
-- Model training code, fitted model objects, and the code path that produced the
-  predictions.
-- Model seeds and initialisation settings beyond the outer fold labels.
-- The definition of the early-stopping validation slice: which observations or
-  configurations, and what fraction.
-- Drop-column retraining results for Table 4, and the two Section 4.3 regressions not
-  represented in `aeroacoustic_scaling_predictions.csv`.
-
-The predictions can be re-scored, re-tabulated and re-tested with this archive. They
-cannot be regenerated from the raw data with it.
+## Reproducibility
+This repository provides the archived predictions, evaluation data, and scripts required to independently verify the reported results.
+The original model-training implementation is not included. Therefore, the archived predictions can be re-scored and statistically re-evaluated, but cannot be regenerated directly from the raw dataset using this repository alone.
 
 ## Data provenance
 

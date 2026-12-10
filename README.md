@@ -176,6 +176,9 @@ NASA Brooks–Pope–Marcolini airfoil self-noise measurements (NASA Reference P
 `10.24432/C5VW2C`, licence CC BY 4.0. The file used here is the unmodified
 `airfoil_self_noise.dat`: 1,503 rows, six whitespace-separated columns, no header.
 
+The dataset is distributed under CC BY 4.0 and remains subject to that licence. The
+repository's MIT licence covers the code and documentation only, not the dataset file.
+
 ```text
 MD5  b12d5b7b475ec7b3971d97f21e377414
 ```
